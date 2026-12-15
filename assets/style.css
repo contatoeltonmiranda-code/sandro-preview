@@ -452,8 +452,6 @@ html.js .oferta__cert.rv:not(.is-in) { transform: translateY(22px) rotate(-1.6de
 .ficha__preco strong { display: block; font-family: var(--titulo); font-weight: 400; font-size: clamp(70px, 6.4vw, 92px); line-height: 0.95; color: var(--marfim); }
 .ficha__avista { display: block; margin-top: 8px; font-size: 16px; color: var(--marfim-2); font-weight: 500; }
 .ficha__ficticio { display: block; margin-top: 6px; font-size: 12.5px; color: var(--marfim-3); font-weight: 500; }
-.ficha__parcela { margin-top: 18px; font-size: 18px; color: var(--marfim-2); }
-.ficha__parcela strong { color: var(--marfim); font-weight: 600; }
 .ficha__apoio { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--linha); font-size: 15.5px; color: var(--marfim); }
 .ficha .btn { margin-top: 28px; }
 .ficha__selos { margin-top: 24px; display: grid; gap: 12px; }
